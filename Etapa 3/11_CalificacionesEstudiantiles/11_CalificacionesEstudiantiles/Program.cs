@@ -24,7 +24,7 @@ namespace _11_CalificacionesEstudiantiles
                 estudiantes[i, 2] = Console.ReadLine();
             }
             Console.WriteLine("----------------------------------------");
-            Console.WriteLine("           Lista de estudiantes         ");
+            Console.WriteLine("|          Lista de estudiantes        |");
             Console.WriteLine("----------------------------------------");
             for (int i = 0; i < n; i++)
             {

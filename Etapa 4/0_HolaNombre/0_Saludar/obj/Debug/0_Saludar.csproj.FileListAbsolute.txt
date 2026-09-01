@@ -1,0 +1,15 @@
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_Saludar\0_Saludar\bin\Debug\0_Saludar.exe.config
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_Saludar\0_Saludar\bin\Debug\0_Saludar.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_Saludar\0_Saludar\bin\Debug\0_Saludar.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_Saludar\0_Saludar\obj\Debug\0_Saludar.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_Saludar\0_Saludar\obj\Debug\0_Saludar.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_Saludar\0_Saludar\obj\Debug\0_Saludar.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\_Saludar\0_Saludar\bin\Debug\0_Saludar.exe.config
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\_Saludar\0_Saludar\obj\Debug\0_Saludar.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\_Saludar\0_Saludar\obj\Debug\0_Saludar.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_HolaNombre\0_Saludar\bin\Debug\0_Saludar.exe.config
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_HolaNombre\0_Saludar\obj\Debug\0_Saludar.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_HolaNombre\0_Saludar\obj\Debug\0_Saludar.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_HolaNombre\0_Saludar\bin\Debug\0_Saludar.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_HolaNombre\0_Saludar\bin\Debug\0_Saludar.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\0_HolaNombre\0_Saludar\obj\Debug\0_Saludar.csprojResolveAssemblyReference.cache

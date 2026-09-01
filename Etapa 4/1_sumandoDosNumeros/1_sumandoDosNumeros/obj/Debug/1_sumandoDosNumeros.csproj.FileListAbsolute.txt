@@ -1,0 +1,9 @@
+C:\Users\Lab AyED\Documents\3_Pallares\AyED_2026-42\Etapa 4\1_sumandoDosNumeros\1_sumandoDosNumeros\bin\Debug\1_sumandoDosNumeros.exe.config
+C:\Users\Lab AyED\Documents\3_Pallares\AyED_2026-42\Etapa 4\1_sumandoDosNumeros\1_sumandoDosNumeros\bin\Debug\1_sumandoDosNumeros.exe
+C:\Users\Lab AyED\Documents\3_Pallares\AyED_2026-42\Etapa 4\1_sumandoDosNumeros\1_sumandoDosNumeros\bin\Debug\1_sumandoDosNumeros.pdb
+C:\Users\Lab AyED\Documents\3_Pallares\AyED_2026-42\Etapa 4\1_sumandoDosNumeros\1_sumandoDosNumeros\obj\Debug\1_sumandoDosNumeros.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\3_Pallares\AyED_2026-42\Etapa 4\1_sumandoDosNumeros\1_sumandoDosNumeros\obj\Debug\1_sumandoDosNumeros.exe
+C:\Users\Lab AyED\Documents\3_Pallares\AyED_2026-42\Etapa 4\1_sumandoDosNumeros\1_sumandoDosNumeros\obj\Debug\1_sumandoDosNumeros.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\1_sumandoDosNumeros\1_sumandoDosNumeros\bin\Debug\1_sumandoDosNumeros.exe.config
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\1_sumandoDosNumeros\1_sumandoDosNumeros\obj\Debug\1_sumandoDosNumeros.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\1_sumandoDosNumeros\1_sumandoDosNumeros\obj\Debug\1_sumandoDosNumeros.pdb

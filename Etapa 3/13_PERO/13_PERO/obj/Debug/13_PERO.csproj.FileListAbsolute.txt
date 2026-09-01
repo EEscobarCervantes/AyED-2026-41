@@ -1,0 +1,6 @@
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 3\13_PERO\13_PERO\bin\Debug\13_PERO.exe.config
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 3\13_PERO\13_PERO\bin\Debug\13_PERO.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 3\13_PERO\13_PERO\bin\Debug\13_PERO.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 3\13_PERO\13_PERO\obj\Debug\13_PERO.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 3\13_PERO\13_PERO\obj\Debug\13_PERO.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 3\13_PERO\13_PERO\obj\Debug\13_PERO.pdb

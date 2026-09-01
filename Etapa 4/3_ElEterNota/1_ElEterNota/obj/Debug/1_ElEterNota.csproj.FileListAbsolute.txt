@@ -1,0 +1,9 @@
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\1_ElEterNota\1_ElEterNota\bin\Debug\1_ElEterNota.exe.config
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\1_ElEterNota\1_ElEterNota\bin\Debug\1_ElEterNota.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\1_ElEterNota\1_ElEterNota\bin\Debug\1_ElEterNota.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\1_ElEterNota\1_ElEterNota\obj\Debug\1_ElEterNota.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\1_ElEterNota\1_ElEterNota\obj\Debug\1_ElEterNota.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\1_ElEterNota\1_ElEterNota\obj\Debug\1_ElEterNota.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\3_ElEterNota\1_ElEterNota\bin\Debug\1_ElEterNota.exe.config
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\3_ElEterNota\1_ElEterNota\obj\Debug\1_ElEterNota.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\3_ElEterNota\1_ElEterNota\obj\Debug\1_ElEterNota.pdb

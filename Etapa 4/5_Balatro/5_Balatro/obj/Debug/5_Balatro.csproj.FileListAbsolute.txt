@@ -1,0 +1,6 @@
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\5_Balatro\5_Balatro\bin\Debug\5_Balatro.exe.config
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\5_Balatro\5_Balatro\bin\Debug\5_Balatro.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\5_Balatro\5_Balatro\bin\Debug\5_Balatro.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\5_Balatro\5_Balatro\obj\Debug\5_Balatro.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\5_Balatro\5_Balatro\obj\Debug\5_Balatro.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\5_Balatro\5_Balatro\obj\Debug\5_Balatro.pdb

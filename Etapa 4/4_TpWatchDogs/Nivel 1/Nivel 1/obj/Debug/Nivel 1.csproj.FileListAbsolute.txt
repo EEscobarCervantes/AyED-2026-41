@@ -1,0 +1,6 @@
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\4_TpWatchDogs\Nivel 1\Nivel 1\bin\Debug\Nivel 1.exe.config
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\4_TpWatchDogs\Nivel 1\Nivel 1\bin\Debug\Nivel 1.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\4_TpWatchDogs\Nivel 1\Nivel 1\bin\Debug\Nivel 1.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\4_TpWatchDogs\Nivel 1\Nivel 1\obj\Debug\Nivel 1.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\4_TpWatchDogs\Nivel 1\Nivel 1\obj\Debug\Nivel 1.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 4\4_TpWatchDogs\Nivel 1\Nivel 1\obj\Debug\Nivel 1.pdb

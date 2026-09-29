@@ -143,12 +143,7 @@ namespace _1_ElEterNota
 
                         for (int i = 0; i < cantidad; i++)
                         {
-                            Console.WriteLine(
-                                "Código: " + refugios[i, 0] +
-                                " | Capacidad: " + refugios[i, 1] +
-                                " | Suministros: " + refugios[i, 2] +
-                                " | Zona: " + refugios[i, 3] +
-                                " | Ocupado: " + refugios[i, 4]);
+                            Console.WriteLine("Código: " + refugios[i, 0] + " | Capacidad: " + refugios[i, 1] + " | Suministros: " + refugios[i, 2] + " | Zona: " + refugios[i, 3] + " | Ocupado: " + refugios[i, 4]);
                         }
 
                         break;
@@ -164,10 +159,7 @@ namespace _1_ElEterNota
                         {
                             if (refugios[i, 4] == 0)
                             {
-                                Console.WriteLine(
-                                    "Código: " + refugios[i, 0] +
-                                    " | Capacidad: " + refugios[i, 1] +
-                                    " | Zona: " + refugios[i, 3]);
+                                Console.WriteLine("Código: " + refugios[i, 0] + " | Capacidad: " + refugios[1, 1] + " | Zona: " + refugios[i, 3]);
 
                                 hayLibres = true;
                             }
@@ -218,12 +210,7 @@ namespace _1_ElEterNota
                         {
                             if (refugios[i, 4] == 1)
                             {
-                                Console.WriteLine(
-                                    "Código: " + refugios[i, 0] +
-                                    " | Capacidad: " + refugios[i, 1] +
-                                    " | Suministros: " + refugios[i, 2] +
-                                    " | Zona: " + refugios[i, 3]);
-
+                                Console.WriteLine( "Código: " + refugios[i, 0] + " | Capacidad: " + refugios[i, 1] + " | Suministros: " + refugios[i, 2] + " | Zona: " + refugios[i, 3]);
                                 hayOcupados = true;
                             }
                         }
@@ -261,9 +248,7 @@ namespace _1_ElEterNota
                         {
                             if (refugios[i, 2] == mayor)
                             {
-                                Console.WriteLine(
-                                    "Código: " + refugios[i, 0] +
-                                    " | Suministros: " + refugios[i, 2]);
+                                Console.WriteLine( "Código: " + refugios[i, 0] + " | Suministros: " + refugios[i, 2]);
                             }
                         }
 
@@ -290,15 +275,11 @@ namespace _1_ElEterNota
                             {
                                 double promedio = (double)suma / contador;
 
-                                Console.WriteLine(
-                                    "Zona " + zona +
-                                    ": promedio de capacidad = " + promedio);
+                                Console.WriteLine("Zona " + zona + ": promedio de capacidad = " + promedio);
                             }
                             else
                             {
-                                Console.WriteLine(
-                                    "Zona " + zona +
-                                    ": no hay refugios.");
+                                Console.WriteLine("Zona " + zona + ": no hay refugios.");
                             }
                         }
 
@@ -322,11 +303,7 @@ namespace _1_ElEterNota
                         {
                             if (refugios[i, 3] == zonaBuscar)
                             {
-                                Console.WriteLine(
-                                    "Código: " + refugios[i, 0] +
-                                    " | Capacidad: " + refugios[i, 1] +
-                                    " | Suministros: " + refugios[i, 2] +
-                                    " | Ocupado: " + refugios[i, 4]);
+                                Console.WriteLine("Código: " + refugios[i, 0] + " | Capacidad: " + refugios[i, 1] +" | Suministros: " + refugios[i, 2] + " | Ocupado: " + refugios[i, 4]);
 
                                 encontradoZona = true;
                             }
@@ -341,7 +318,7 @@ namespace _1_ElEterNota
 
 
                     case 8:
-
+ 
                         Console.WriteLine(
                             "Saliendo del sistema... ¡Que la nevada no te atrape!");
 

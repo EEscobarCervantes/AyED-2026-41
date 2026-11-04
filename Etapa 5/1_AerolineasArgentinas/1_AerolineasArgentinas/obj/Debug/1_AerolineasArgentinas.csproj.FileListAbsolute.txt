@@ -1,0 +1,6 @@
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 5\1_AerolineasArgentinas\1_AerolineasArgentinas\bin\Debug\1_AerolineasArgentinas.exe.config
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 5\1_AerolineasArgentinas\1_AerolineasArgentinas\bin\Debug\1_AerolineasArgentinas.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 5\1_AerolineasArgentinas\1_AerolineasArgentinas\bin\Debug\1_AerolineasArgentinas.pdb
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 5\1_AerolineasArgentinas\1_AerolineasArgentinas\obj\Debug\1_AerolineasArgentinas.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 5\1_AerolineasArgentinas\1_AerolineasArgentinas\obj\Debug\1_AerolineasArgentinas.exe
+C:\Users\Lab AyED\Documents\3_Escobar\AyED-2026-41\Etapa 5\1_AerolineasArgentinas\1_AerolineasArgentinas\obj\Debug\1_AerolineasArgentinas.pdb

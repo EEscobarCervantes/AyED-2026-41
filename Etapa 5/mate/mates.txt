@@ -1,0 +1,73 @@
+     Mate de madera
+     * capacidad = 200ml
+     * altura = 10
+     * radio = 4
+     * material = "madera"
+     * estalaquedo = true
+     * tiene bombilla = true
+     * cant de agua = 0
+     * tomar()=void
+
+    MATE METALICO SIN ASAS
+     * capacidad = 100ml
+     * altura = 10
+     * radio = 3
+     * material = "metalico"
+     * pulido = true
+     * tiene bombilla = true
+     * cant de agua = 0
+     * cebar()=void 
+*    * tomar()=void
+
+    MATE ROJO 
+     *capacidad = 150ml
+     * altura = 10
+     * radio = 5
+     * material = "vidrio"
+     * pulido = false
+     * tiene bombilla = false
+     * cant de agua = 5
+     * cebar()=void 
+*    * tomar()=void
+
+    MATE CERAMICA
+     *capacidad = 150ml
+     * altura = 10
+     * radio = 5
+     * color = "ceramica"
+     * pulido = true
+     * tiene bombilla = false
+     * cant de agua = 0
+     * cebar()=void 
+     * tomar()=void
+
+    MATE PEQUEÑO CON ASAS
+     *capacidad = 50ml
+     * altura = 5
+     * radio = 2
+     * Material = "metal"
+     * pulido = true
+     * tiene bombilla = false
+     * cant de agua = 0
+     * cebar()=void 
+     * tomar()=void
+
+   MATE METALICO CON ASAS
+     *capacidad = 100ml
+     * altura = 7
+     * radio = 4
+     * Material = "metal"
+     * pulido = true
+     * tiene bombilla = true
+     * cant de agua = 0
+     * cebar()=void 
+     * tomar()=void
+
+
+
+
+
+
+
+
+
